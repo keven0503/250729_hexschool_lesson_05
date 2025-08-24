@@ -1,0 +1,45 @@
+container
+nav
+tabs
+card 卡片
+Dropdowns 下拉式選單
+
+
+
+table 表格
+table hover (table-hover)
+
+form
+Checks & radios
+select 用Dropdowns取代
+Floating labels 浮動的標籤
+
+
+
+bg color
+border-radius (round-1)
+border
+
+
+margin (me-1 mb-1)
+padding (pe-1 py-1)
+
+margin 置中 mx-auto
+
+
+flex
+flex gap (gap-3)
+flex justify (justify-content-between)
+flex shrink (flex-shrink-0)
+
+
+
+
+font size (fs-1)
+font color (text-secondary)
+font weight (fw-blod)
+font text align (text-center  align-bottom)
+
+Badge 有框元件
+
+display (d-none)
